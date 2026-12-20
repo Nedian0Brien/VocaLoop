@@ -141,3 +141,7 @@ VOCALOOP_API_URL=http://localhost:3050 npm run ios:sync
 - `docs/plan/Specification.md`
 - `docs/superpowers/specs/2026-06-19-screenshot-vocabulary-import-design.md`
 - `ecosystem.config.cjs`
+
+## 라이선스
+
+[MITNC-1.0](LICENSE) (MIT, Anthropic 제외). 소스 공개 라이선스이며 OSI 승인 오픈소스가 아니다. `public/dictionaries/`의 사전 데이터([고지](public/dictionaries/en-ko-autocomplete.notice.txt))에는 원래 라이선스가 적용된다.

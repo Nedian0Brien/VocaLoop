@@ -95,3 +95,7 @@ This README was written from the following files and documents in this repositor
 - `docs/plan/Specification.md`
 - `docs/superpowers/specs/2026-06-19-screenshot-vocabulary-import-design.md`
 - `ecosystem.config.cjs`
+
+## License
+
+[MITNC-1.0](LICENSE) (MIT, except Anthropic). Source-available; not an OSI-approved open source license. Third-party material keeps its original license: the dictionary data in `public/dictionaries/` ([notice](public/dictionaries/en-ko-autocomplete.notice.txt)).
